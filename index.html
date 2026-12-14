@@ -1,18 +1,46 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-title-tr="Mustafa İlter · Projeler" data-title-en="Mustafa İlter · Projects">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oyunlar · Games</title>
-<link rel="stylesheet" href="style.css">
+<title>Mustafa İlter · Projeler</title>
+<meta name="description" content="Mustafa İlter'in projeleri. · Projects by Mustafa İlter.">
+<link rel="stylesheet" href="style.css?v=2">
+<script src="lang.js?v=2"></script>
 </head>
 <body>
 <main>
-  <h1>Oyunlar · Games</h1>
-  <ul>
-    <li><a href="damga/">Damga! / Stamp It!</a> · <a href="damga/privacy.html">Gizlilik · Privacy</a></li>
-  </ul>
-  <p class="meta">İletişim · Contact: <a href="mailto:damga.oyun@gmail.com">damga.oyun@gmail.com</a></p>
+  <div class="topbar">
+    <div class="lang-switch" role="group" aria-label="Dil · Language">
+      <button type="button" data-set-lang="tr">TR</button><button type="button" data-set-lang="en">EN</button>
+    </div>
+  </div>
+
+  <header>
+    <h1>Mustafa İlter</h1>
+  </header>
+
+  <section>
+    <h2><span data-lang="tr">Projeler</span><span data-lang="en">Projects</span></h2>
+    <ul class="apps">
+      <li class="app">
+        <img src="damga/icon.png" alt="" width="64" height="64">
+        <div>
+          <h3><a href="damga/"><span data-lang="tr">Damga!</span><span data-lang="en">Stamp It!</span></a></h3>
+          <p data-lang="tr">Tek dokunuşla oynanan bir ofis damgalama oyunu.</p>
+          <p data-lang="en">A one-tap office stamping game.</p>
+          <p class="links">
+            <a href="damga/"><span data-lang="tr">Sayfa</span><span data-lang="en">Page</span></a>
+            <a href="damga/privacy.html"><span data-lang="tr">Gizlilik</span><span data-lang="en">Privacy</span></a>
+          </p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><span data-lang="tr">İletişim</span><span data-lang="en">Contact</span>: <a href="mailto:damga.oyun@gmail.com">damga.oyun@gmail.com</a></p>
+  </footer>
 </main>
 </body>
 </html>

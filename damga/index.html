@@ -1,22 +1,40 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-title-tr="Damga!" data-title-en="Stamp It!">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Damga! / Stamp It!</title>
-<link rel="stylesheet" href="../style.css">
+<title>Damga!</title>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="../lang.js?v=2"></script>
 </head>
 <body>
 <main>
-  <h1>Damga! / Stamp It!</h1>
-  <p class="meta">Tek dokunuşla oynanan bir ofis damgalama oyunu. · A one-tap office stamping game.</p>
-  <p>Bant hızlanıyor, evraklar akıyor. Doğru evrağı doğru anda damgala; kırmızı evrakı ve sahte imzayı geçir.</p>
-  <p lang="en">The belt speeds up and the papers keep coming. Stamp the right paper at the right moment; let red papers and forged signatures pass.</p>
-  <h2>Bağlantılar · Links</h2>
-  <ul>
-    <li><a href="privacy.html">Gizlilik politikası · Privacy policy</a></li>
-    <li>Destek · Support: <a href="mailto:damga.oyun@gmail.com">damga.oyun@gmail.com</a></li>
-  </ul>
+  <div class="topbar">
+    <div class="lang-switch" role="group" aria-label="Dil · Language">
+      <button type="button" data-set-lang="tr">TR</button><button type="button" data-set-lang="en">EN</button>
+    </div>
+  </div>
+  <div data-lang="tr">
+    <h1>Damga!</h1>
+    <p class="meta">Tek dokunuşla oynanan bir ofis damgalama oyunu.</p>
+    <p>Bant hızlanıyor, evraklar akıyor. Doğru evrağı doğru anda damgala; kırmızı evrakı ve sahte imzayı geçir.</p>
+    <h2>Bağlantılar</h2>
+    <ul>
+      <li><a href="privacy.html">Gizlilik politikası</a></li>
+      <li>Destek: <a href="mailto:damga.oyun@gmail.com">damga.oyun@gmail.com</a></li>
+    </ul>
+  </div>
+  <div data-lang="en">
+    <h1>Stamp It!</h1>
+    <p class="meta">A one-tap office stamping game.</p>
+    <p>The belt speeds up and the papers keep coming. Stamp the right paper at the right moment; let red papers and forged signatures pass.</p>
+    <h2>Links</h2>
+    <ul>
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li>Support: <a href="mailto:damga.oyun@gmail.com">damga.oyun@gmail.com</a></li>
+    </ul>
+  </div>
 </main>
+<footer><a href="../"><span data-lang="tr">Tüm projeler</span><span data-lang="en">All projects</span></a></footer>
 </body>
 </html>

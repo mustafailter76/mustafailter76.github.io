@@ -1,16 +1,21 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-title-tr="Gizlilik Politikası — Damga!" data-title-en="Privacy Policy — Stamp It!">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik Politikası · Privacy Policy — Damga! / Stamp It!</title>
-<link rel="stylesheet" href="../style.css">
+<title>Gizlilik Politikası — Damga!</title>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="../lang.js?v=2"></script>
 </head>
 <body>
 <main>
-  <div class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a></div>
+  <div class="topbar">
+    <div class="lang-switch" role="group" aria-label="Dil · Language">
+      <button type="button" data-set-lang="tr">TR</button><button type="button" data-set-lang="en">EN</button>
+    </div>
+  </div>
 
-  <section id="tr">
+  <section id="tr" data-lang="tr">
     <h1>Gizlilik Politikası</h1>
     <p class="meta">Damga! (iOS ve Android) · Yürürlük tarihi: 14 Aralık 2026</p>
 
@@ -48,9 +53,7 @@
     <p><a href="mailto:damga.oyun@gmail.com">damga.oyun@gmail.com</a></p>
   </section>
 
-  <hr>
-
-  <section id="en" lang="en">
+  <section id="en" data-lang="en">
     <h1>Privacy Policy</h1>
     <p class="meta">Stamp It! (iOS and Android) · Effective date: December 14, 2026</p>
 
@@ -88,6 +91,6 @@
     <p><a href="mailto:damga.oyun@gmail.com">damga.oyun@gmail.com</a></p>
   </section>
 </main>
-<footer><a href="./">Damga! / Stamp It!</a></footer>
+<footer><a href="./"><span data-lang="tr">Damga!</span><span data-lang="en">Stamp It!</span></a></footer>
 </body>
 </html>
